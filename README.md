@@ -1,6 +1,6 @@
 # FTC-34348
 This is our code for our FTC bot.  
-Some projects are **not tested**, so be warned. 
+Some projects are **not tested**, so be warned.  
 ArcadeDrive and TankDrive are pretty good drivetrain codes to use, so you can use them at will.  
 Flippertigibbet and Rollerbardive were for an old prototype. They are deprecated.  
 If it starts with REV it's for the 2026-27 REV starterbot.  
