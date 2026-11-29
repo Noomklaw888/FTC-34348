@@ -13,8 +13,8 @@ public class REV_4 extends LinearOpMode {
 
     private DcMotor leftDrive = null;
     private DcMotor rightDrive = null;
-    private DcMotor intakeDrive = null;
-    private DcMotorEx flyDrive = null;
+    private DcMotorEx intakeDrive = null;
+    private DcMotor flyDrive = null;
     private Servo pservo = null;
     private CRServo feedo = null;
     
@@ -24,8 +24,8 @@ public class REV_4 extends LinearOpMode {
         // Connect variables to the names you set in "Configure Robot"
         leftDrive   = hardwareMap.get(DcMotor.class, "left_drive");
         rightDrive  = hardwareMap.get(DcMotor.class, "right_drive");
-        intakeDrive = hardwareMap.get(DcMotor.class, "intake");
-        flyDrive    = hardwareMap.get(DcMotorEx.class, "flywheel");
+        intakeDrive = hardwareMap.get(DcMotorEx.class, "intake");
+        flyDrive    = hardwareMap.get(DcMotor.class, "flywheel");
         pservo      = hardwareMap.get(Servo.class, "pservo");
         feedo       = hardwareMap.get(CRServo.class, "feedo");
 
@@ -97,8 +97,8 @@ public class REV_4 extends LinearOpMode {
             // Send power to the motors
             leftDrive.setPower(leftPower);
             rightDrive.setPower(rightPower);
-            intakeDrive.setPower(intakepower);
-            flyDrive.setVelocity(flypower);
+            intakeDrive.setVelocity(intakepower);
+            flyDrive.setPower(flypower);
 
             // Show telemetry on Driver Station
             telemetry.addData("Left Motor Power", leftPower);
