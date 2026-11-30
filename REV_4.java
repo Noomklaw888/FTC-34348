@@ -56,7 +56,7 @@ public class REV_4 extends LinearOpMode {
             if (gamepad1.left_trigger > 0.5) {
                 intakepower = -1400; //Corner Shot
             } else if (gamepad1.left_bumper) {
-                intakepower = -1200; // normshot
+                intakepower = -1320; // normshot
             } else {
                 intakepower = 0.0;
             }
